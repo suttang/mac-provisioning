@@ -5,6 +5,7 @@
 | 管理する状態 | 管理元 |
 | --- | --- |
 | dotfiles と安定したアプリ設定 | chezmoi |
+| Terraform の共有キャッシュ | chezmoi（`~/.terraformrc` と `~/.terraform.d/plugin-cache` ディレクトリのみ。キャッシュの中身は管理しない） |
 | Homebrew formula、cask、tap、Mac App Store アプリ | Homebrew Bundle |
 | Node、Bun、Terraform、process-compose などの持ち運べる開発ランタイムと CLI | mise |
 | Python ランタイム、環境、Python ツール | uv |

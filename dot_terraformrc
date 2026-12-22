@@ -1,0 +1,2 @@
+# Share provider packages across Terraform working directories.
+plugin_cache_dir = "$HOME/.terraform.d/plugin-cache"
