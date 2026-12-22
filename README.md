@@ -37,6 +37,8 @@ chezmoi init --apply suttang/mac-provisioning
 
 ## 日常的な使い方
 
+Terraform の共有キャッシュの使い方は [docs/terraform-plugin-cache.md](docs/terraform-plugin-cache.md) を参照してください。
+
 適用前に変更内容を確認します。
 
 ```sh
